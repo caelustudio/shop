@@ -648,7 +648,7 @@ h1,h2,h3,h4,h5,h6{font-weight:500 !important;-webkit-text-stroke:.3px currentCol
     revealEls.forEach(function (el) { observer.observe(el); });
   })();
 </script>
-<script>(function(){if(window.top!==window.self)return;var T='https://caelus-terminal.app.workbuddy.host/api/collect';function t(e,m){try{m=m||{};if(document.title&&!m.title)m.title=String(document.title).replace(/\s*[·|-]\s*Caelus Studio.*$/i,'').slice(0,60);var v=localStorage.getItem('caelus_vid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('caelus_vid',v)}navigator.sendBeacon(T,JSON.stringify({site:'shop',event:e,meta:m,path:location.pathname,ref:document.referrer,vid:v}))}catch(_){}}window.caelusTrack=t;t('page_view');var f=document.querySelector('.order-card form');if(f)f.addEventListener('submit',function(){t('order_submit')},true);})();</script>
+<script>(function(){if(window.top!==window.self)return;var T='https://terminal.caelus.top/api/collect';function t(e,m){try{m=m||{};if(document.title&&!m.title)m.title=String(document.title).replace(/\s*[·|-]\s*Caelus Studio.*$/i,'').slice(0,60);var v=localStorage.getItem('caelus_vid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('caelus_vid',v)}navigator.sendBeacon(T,JSON.stringify({site:'shop',event:e,meta:m,path:location.pathname,ref:document.referrer,vid:v}))}catch(_){}}window.caelusTrack=t;t('page_view');var f=document.querySelector('.order-card form');if(f)f.addEventListener('submit',function(){t('order_submit')},true);})();</script>
 <script src="i18n.js"></script>
 <script src="assets/turnstile.js?v=20261115"></script>
 <!-- ===== 商店维护提示（追加） ===== -->
@@ -719,7 +719,7 @@ h1,h2,h3,h4,h5,h6{font-weight:500 !important;-webkit-text-stroke:.3px currentCol
 /* ===== 订购支付流程：提交表单 → 扫码支付 → 我已支付 → 感谢 ===== */
 (function () {
   var PRICE = 9.9;
-  var ORDER_API = 'https://caelus-terminal.app.workbuddy.host/api/order';
+  var ORDER_API = 'https://terminal.caelus.top/api/order';
 
   var form = document.getElementById('orderForm');
   var overlay = document.getElementById('payOverlay');
@@ -870,6 +870,6 @@ h1,h2,h3,h4,h5,h6{font-weight:500 !important;-webkit-text-stroke:.3px currentCol
       <button type="button" id="cookieAccept" class="is-primary">全部接受</button>
     </div>
   </div>
-<script>(function(){if(window.top!==window.self)return;var m=document.cookie.match(/(?:^|;\s*)starid_token=([^;]*)/);var tk=m?decodeURIComponent(m[1]):'';if(!tk){try{tk=localStorage.getItem('starid_token')||''}catch(_){}}if(!tk)return;var p=JSON.stringify({token:tk,path:location.pathname,title:'星轨钥匙扣',url:location.href,kind:'view'});try{if(navigator.sendBeacon)navigator.sendBeacon('https://caelus-terminal.app.workbuddy.host/api/record/shop',new Blob([p],{type:'application/json'}));else fetch('https://caelus-terminal.app.workbuddy.host/api/record/shop',{method:'POST',headers:{'content-type':'application/json'},body:p,keepalive:true})}catch(_){}})();</script>
+<script>(function(){if(window.top!==window.self)return;var m=document.cookie.match(/(?:^|;\s*)starid_token=([^;]*)/);var tk=m?decodeURIComponent(m[1]):'';if(!tk){try{tk=localStorage.getItem('starid_token')||''}catch(_){}}if(!tk)return;var p=JSON.stringify({token:tk,path:location.pathname,title:'星轨钥匙扣',url:location.href,kind:'view'});try{if(navigator.sendBeacon)navigator.sendBeacon('https://terminal.caelus.top/api/record/shop',new Blob([p],{type:'application/json'}));else fetch('https://terminal.caelus.top/api/record/shop',{method:'POST',headers:{'content-type':'application/json'},body:p,keepalive:true})}catch(_){}})();</script>
 </body>
 </html>

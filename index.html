@@ -766,8 +766,8 @@ h1,h2,h3,h4,h5,h6{font-weight:500 !important;-webkit-text-stroke:.3px currentCol
 <script>
 /* ===== 账号系统 ===== */
 (function () {
-  var AUTH_API = 'https://caelus-terminal.app.workbuddy.host/api/auth';
-  var ORDER_API = 'https://caelus-terminal.app.workbuddy.host/api/order';
+  var AUTH_API = 'https://terminal.caelus.top/api/auth';
+  var ORDER_API = 'https://terminal.caelus.top/api/order';
   var COOKIE_NAME = 'caelus_auth_token';
   var PRICE = 9.9;
 
@@ -1255,12 +1255,12 @@ h1,h2,h3,h4,h5,h6{font-weight:500 !important;-webkit-text-stroke:.3px currentCol
     revealEls.forEach(function (el) { observer.observe(el); });
   })();
 </script>
-<script>(function(){if(window.top!==window.self)return;var T='https://caelus-terminal.app.workbuddy.host/api/collect';function t(e,m){try{m=m||{};if(document.title&&!m.title)m.title=String(document.title).replace(/\s*[·|-]\s*Caelus Studio.*$/i,'').slice(0,60);var v=localStorage.getItem('caelus_vid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('caelus_vid',v)}navigator.sendBeacon(T,JSON.stringify({site:'shop',event:e,meta:m,path:location.pathname,ref:document.referrer,vid:v}))}catch(_){}}window.caelusTrack=t;t('page_view');})();</script>
+<script>(function(){if(window.top!==window.self)return;var T='https://terminal.caelus.top/api/collect';function t(e,m){try{m=m||{};if(document.title&&!m.title)m.title=String(document.title).replace(/\s*[·|-]\s*Caelus Studio.*$/i,'').slice(0,60);var v=localStorage.getItem('caelus_vid');if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem('caelus_vid',v)}navigator.sendBeacon(T,JSON.stringify({site:'shop',event:e,meta:m,path:location.pathname,ref:document.referrer,vid:v}))}catch(_){}}window.caelusTrack=t;t('page_view');})();</script>
 <script>
 /* ===== 账号系统 ===== */
 (function () {
-  var AUTH_API = 'https://caelus-terminal.app.workbuddy.host/api/auth';
-  var ORDER_API = 'https://caelus-terminal.app.workbuddy.host/api/order';
+  var AUTH_API = 'https://terminal.caelus.top/api/auth';
+  var ORDER_API = 'https://terminal.caelus.top/api/order';
   var COOKIE_NAME = 'caelus_auth_token';
   var PRICE = 9.9;
 
@@ -1485,7 +1485,7 @@ h1,h2,h3,h4,h5,h6{font-weight:500 !important;-webkit-text-stroke:.3px currentCol
   // 商品配置：id / 展示名 / 单价（元）
   var PRODUCTS = [{ match: 'keychain.html', id: 'keychain', name: 'Caelus Studio 钥匙扣', price: 9.9 }];
   // 订单接收后端（terminal-app），失败时会提示重试
-  var ORDER_API = 'https://caelus-terminal.app.workbuddy.host/api/order';
+  var ORDER_API = 'https://terminal.caelus.top/api/order';
 
   var overlay = document.getElementById('payOverlay');
   if (!overlay) return;
